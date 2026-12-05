@@ -45,7 +45,6 @@ room visualizer, sample and consultation requests saved as leads, admin studio w
 `react 19` `express 5` `mongodb` `gridfs` `sharp` `zod`
 
 **🧪 smaller stuff**
-- [nestjs blog api](https://github.com/mkhalilhaider/Nest-JS---Blog-App-API-): rest api in nestjs + typescript
 - [react + appwrite app](https://github.com/mkhalilhaider/ReactApp-with-AppWrite): react, redux toolkit and appwrite as the backend
 
 ---
