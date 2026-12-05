@@ -17,7 +17,7 @@ full stack developer from karachi. i build web apps end to end: frontend, backen
 
 - fixing prod at off the school
 - finishing exam eye before graduation
-- building a curtain showroom for a client
+- building a digital curtain showroom
 - reading charts when i should be reading docs
 
 ---
@@ -38,7 +38,7 @@ built the react frontend (storefront, checkout, order tracking, admin panel) and
 
 `react 19` `vite` `tailwind` `tanstack query` `zustand` `node` `express` `mongodb`
 
-**🪟 digital curtain showroom** · client project, in progress
+**🪟 digital curtain showroom** · in progress
 
 room visualizer, sample and consultation requests saved as leads, admin studio with staff accounts and catalogue editing.
 
