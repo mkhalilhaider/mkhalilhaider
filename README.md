@@ -1,7 +1,7 @@
 # hey, i'm khalil 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=3FB950&center=true&vCenter=true&width=640&lines=full+stack+developer+%C2%B7+karachi;react+%C2%B7+node+%C2%B7+mongodb+%C2%B7+typescript;fixing+prod+by+day%2C+shipping+side+projects+by+night" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=3FB950&center=true&vCenter=true&width=640&lines=full+stack+developer+%C2%B7+karachi;react+%C2%B7+node+%C2%B7+mongodb+%C2%B7+javascript;fixing+prod+by+day%2C+shipping+side+projects+by+night" alt="typing intro" />
 </p>
 
 full stack developer from karachi. i build web apps end to end: frontend, backend, and the server it all runs on.
