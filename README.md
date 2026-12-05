@@ -1,11 +1,24 @@
 # hey, i'm khalil 👋
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=3FB950&center=true&vCenter=true&width=640&lines=full+stack+developer+%C2%B7+karachi;react+%C2%B7+node+%C2%B7+mongodb+%C2%B7+typescript;fixing+prod+by+day%2C+shipping+side+projects+by+night" alt="typing intro" />
+</p>
+
 full stack developer from karachi. i build web apps end to end: frontend, backend, and the server it all runs on.
 
 - 💼 full stack developer @ **Off The School** (edtech non-profit). joined right as their office management system went live, so month one was bug reports. traced every one from the react screen down to redis, nginx and the vps
 - 🎓 cs @ **MAJU**, graduating feb 2027
 - 🤖 i use claude code every day. ai writes fast, i make sure it's right
 - 📈 side quest: crypto, stocks, markets. fintech is where i want to end up
+
+---
+
+### 🛠️ right now
+
+- fixing prod at off the school
+- finishing exam eye before graduation
+- building a curtain showroom for a client
+- reading charts when i should be reading docs
 
 ---
 
@@ -63,16 +76,23 @@ room visualizer, sample and consultation requests saved as leads, admin studio w
 
 ### 📈 stats
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mkhalilhaider&layout=compact&theme=highcontrast)
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=mkhalilhaider&theme=github-dark-blue&hide_border=true" alt="github streak" />
+</p>
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=mkhalilhaider&theme=highcontrast)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mkhalilhaider/mkhalilhaider/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/mkhalilhaider/mkhalilhaider/output/github-snake.svg" alt="snake eating my contributions" />
+  </picture>
+</p>
 
 ---
 
 ### 📫 say hi
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadkhalilhaider/)
-[![Email](https://img.shields.io/badge/-Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:khalil.haider2109@gmail.com)
+[![Email](https://img.shields.io/badge/-Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:khalilhaider.dev@gmail.com)
 [![GitHub Followers](https://img.shields.io/github/followers/mkhalilhaider?style=social)](https://github.com/mkhalilhaider)
 
 open to full-stack and backend roles, remote or on-site in karachi and the gulf.
