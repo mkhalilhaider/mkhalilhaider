@@ -1,97 +1,78 @@
-# 👋 Hey, I’m **Muhammad Khalil Haider**  
+# hey, i'm khalil 👋
 
-I’m a **Full-Stack (MERN) Developer**, passionate about building modern, maintainable, and functional web applications.  
-Currently pursuing my **Bachelor’s in Computer Science** and working as a **Full-Stack (MERN) Intern**, I’m deepening my backend development skills with **NestJS**, **TypeScript**, and **PostgreSQL**, while continuing to build full-stack projects using the **MERN** stack.  
+full stack developer from karachi. i build web apps end to end: frontend, backend, and the server it all runs on.
 
----
-
-### 💡 **About Me**
-
-- 🎓 **Computer Science undergraduate** exploring software from fundamentals to real-world systems  
-- 💼 **Full-Stack (MERN) Intern** gaining hands-on experience in MERN Stack development  
-- 🧩 Completed a **MERN Stack course** and developed multiple full-stack personal projects  
-- ⚙️ Currently learning **NestJS**, **PostgreSQL**, **TypeORM**, and **TypeScript**  
-- 🧠 Exploring **Python** fundamentals through my university’s AI course  
-- 🚀 Focused on writing clean, structured, and efficient code  
+- 💼 full stack developer @ **Off The School** (edtech non-profit). joined right as their office management system went live, so month one was bug reports. traced every one from the react screen down to redis, nginx and the vps
+- 🎓 cs @ **MAJU**, graduating feb 2027
+- 🤖 i use claude code every day. ai writes fast, i make sure it's right
+- 📈 side quest: crypto, stocks, markets. fintech is where i want to end up
 
 ---
 
-### 🧰 **Tech Stack**
+### 🚀 stuff i've shipped
 
-#### 🗣️ **Languages**
+**🎓 Exam Eye** · final-year project, team of 3 · [showcase](https://fyp-showcase-website-two.vercel.app/)
+
+an exam system that checks your face before the paper opens and tells the invigilator live when you leave the tab.
+
+6 role-based consoles · face match with a head-turn check · live proctoring · auto-grading · 381 backend tests, all green
+
+`react 19` `node` `express` `mongodb` `socket.io` `webrtc` `mediapipe` `jest` `playwright`
+
+**🛒 Adeeb Supplement** · live e-commerce store · [live](https://adeeb-supplement-frontend-v2.vercel.app/)
+
+built the react frontend (storefront, checkout, order tracking, admin panel) and some of the backend.
+
+`react 19` `vite` `tailwind` `tanstack query` `zustand` `node` `express` `mongodb`
+
+**🪟 digital curtain showroom** · client project, in progress
+
+room visualizer, sample and consultation requests saved as leads, admin studio with staff accounts and catalogue editing.
+
+`react 19` `express 5` `mongodb` `gridfs` `sharp` `zod`
+
+**🧪 smaller stuff**
+- [nestjs blog api](https://github.com/mkhalilhaider/Nest-JS---Blog-App-API-): rest api in nestjs + typescript
+- [react + appwrite app](https://github.com/mkhalilhaider/ReactApp-with-AppWrite): react, redux toolkit and appwrite as the backend
+
+---
+
+### 🧰 stack
+
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-
-#### ⚙️ **Frameworks & Libraries**
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
+![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express&logoColor=white)
 ![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-
-#### 🧩 **Databases & ORM**
+![Socket.IO](https://img.shields.io/badge/-Socket.IO-010101?style=flat&logo=socket.io&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Mongoose](https://img.shields.io/badge/-Mongoose-880000?style=flat&logo=mongoose&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-![TypeORM](https://img.shields.io/badge/-TypeORM-FE0803?style=flat&logo=typescript&logoColor=white)
-
-#### 🧠 **Tools & Workflow**
+![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Nginx](https://img.shields.io/badge/-Nginx-009639?style=flat&logo=nginx&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat&logo=vercel&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/-MediaPipe-0097A7?style=flat&logo=google&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 
 ---
 
-### 🚀 **Projects I’ve Built**
-
-#### 🏥 **Doctor’s Appointment System**
-A complete appointment scheduling platform for doctors and patients with authentication and role-based dashboards.  
-**Tech:** MERN Stack (MongoDB, Express.js, React, Node.js, Mongoose)  
-🔗 [View Repository](https://github.com/mkhalilhaider/Doctor-Appointment-System)
-
-#### 🔗 **URL Shortener**
-A clean and functional URL shortener that provides redirect tracking and analytics.  
-**Tech:** MERN Stack  
-🔗 [View Repository](https://github.com/mkhalilhaider/URL_Shortener)
-
-#### 💼 **Dynamic Portfolio Website**
-A personal portfolio with dynamic data rendering and responsive UI.  
-**Tech:** React, Node.js, Express, MongoDB  
-🔗 [View Repository](https://github.com/mkhalilhaider/dynamic-portfolio)
-
-#### 💳 **Subscription Tracker**
-Tracks and manages online subscriptions with CRUD operations and upcoming renewal reminders.  
-**Tech:** MERN Stack (React, Node.js, Express, MongoDB)  
-🔗 [View Repository](https://github.com/mkhalilhaider/Subscription-Tracker-MERN)
-
----
-### 🧠 **Currently Learning**
-
-- Diving into **NestJS** and **TypeORM** to understand scalable backend development  
-- Learning the fundamentals of **PostgreSQL** and relational database design  
-- Practicing **TypeScript** to write type-safe and maintainable code  
-- Strengthening **Python** fundamentals as part of my university AI coursework, preparing for future AI/ML projects
-- Deepening knowledge of API design, database relationships, and backend architecture  
-
----
-
-### 📈 **GitHub Stats**
+### 📈 stats
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mkhalilhaider&layout=compact&theme=highcontrast)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=mkhalilhaider&theme=highcontrast)
 
-
-
 ---
 
-### 📫 **Connect With Me**
+### 📫 say hi
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mkhalilhaider/)  
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadkhalilhaider/)
+[![Email](https://img.shields.io/badge/-Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:khalil.haider2109@gmail.com)
 [![GitHub Followers](https://img.shields.io/github/followers/mkhalilhaider?style=social)](https://github.com/mkhalilhaider)
+
+open to full-stack and backend roles, remote or on-site in karachi and the gulf.
