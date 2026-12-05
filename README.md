@@ -24,7 +24,7 @@ full stack developer from karachi. i build web apps end to end: frontend, backen
 
 ### 🚀 stuff i've shipped
 
-**🎓 Exam Eye** · final-year project, team of 3 · [showcase](https://fyp-showcase-website-two.vercel.app/)
+**🎓 Exam Eye** · final-year project, team of 3, i led the build · [showcase](https://fyp-showcase-website-two.vercel.app/)
 
 an exam system that checks your face before the paper opens and tells the invigilator live when you leave the tab.
 
@@ -34,7 +34,7 @@ an exam system that checks your face before the paper opens and tells the invigi
 
 **🛒 Adeeb Supplement** · live e-commerce store · [live](https://adeeb-supplement-frontend-v2.vercel.app/)
 
-built the react frontend (storefront, checkout, order tracking, admin panel) and some of the backend.
+for a friend's supplement business, built with zakir raza. i did the react frontend (storefront, checkout, order tracking, admin panel) and some of the backend.
 
 `react 19` `vite` `tailwind` `tanstack query` `zustand` `node` `express` `mongodb`
 
